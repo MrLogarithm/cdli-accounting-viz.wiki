@@ -4,7 +4,7 @@ The CDLI hosts a broad assortment of ancient text data, including thousands of a
 This project has sought to make these accounts more accessible to experts and laypeople alike. We provide tools for converting Sumerian numbers to modern Arabic notation and use the converted values to compute a variety of statistics about counted objects. We also derive information about collocated items and descriptors, and present this information through a series of interactive visualizations designed to help users understand how different items were represented in the ancient Mesopotamian economy.
 
 ## Contributions
-The code for this project is hosted on the [cdli-accounting-viz](https://github.com/MrLogarithm/cdli-accounting-viz) repository. It is merged with the rest of the CDLI framework in pull request [!151](https://gitlab.com/cdli/framework/-/merge_requests/151).
+The code for this project is hosted on the [cdli-accounting-viz](https://github.com/MrLogarithm/cdli-accounting-viz) repository. See the [README](https://github.com/MrLogarithm/cdli-accounting-viz/blob/master/README.md) for install instructions. It is merged with the rest of the CDLI framework in pull request [!151](https://gitlab.com/cdli/framework/-/merge_requests/151).
 
 ## Objectives & Deliverables
 * Numeral conversion
