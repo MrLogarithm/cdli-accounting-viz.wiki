@@ -33,7 +33,7 @@ Stretch Goals:
 * Support for extra languages
 
 ## Discussion of Results
-The main objectives were all successfully completed; there was not enough time to address the stretch goal of supporting extra languages. We will discuss each objective in turn, beginning with the numeral conversion.
+The main objectives were all successfully completed; there was not enough time to address the stretch goal of supporting extra languages. We will discuss each objective in turn, beginning with the numeral conversion. Suggestions for future work are given below, and can also be found on [the issues page](https://github.com/MrLogarithm/cdli-accounting-viz/issues).
 
 ### Numeral Conversion
 We consulted a range of Sumerian grammars to learn the rules underlying Sumerian metrology, and implemented these rules in the `convert` python module. This module supports conversion of the following types of numbers:
